@@ -63,7 +63,7 @@ All official client libraries are strictly typed, versioned, and ready for produ
 | **React / Next.js** | [`@setsig/react`](https://www.npmjs.com/package/@setsig/react) | React 18 & 19 hooks and RSC-safe rotating QR kiosk components | [`setsig-react`](https://github.com/setsig/setsig-react) |
 | **Browser / Web** | [`@setsig/browser`](https://www.npmjs.com/package/@setsig/browser) | Web & tablet kiosk SDK with geolocation and Web Crypto SHA-256 | [`setsig-browser`](https://github.com/setsig/setsig-browser) |
 | **Go** | [`setsig-go`](https://pkg.go.dev/github.com/setsig/setsig-go) | Zero-dependency Go client with retries and constant-time HMAC verification | [`setsig-go`](https://github.com/setsig/setsig-go) |
-| **Python** | [`setsig`](https://pypi.org/project/setsig/) | Zero-dependency Python 3.10+ client with cryptographic helpers | [`setsig-python`](https://github.com/setsig/setsig-python) |
+| **Python** | [`setsig-sdk`](https://pypi.org/project/setsig-sdk/) | Zero-dependency Python 3.10+ client with cryptographic helpers | [`setsig-python`](https://github.com/setsig/setsig-python) |
 | **iOS / Swift** | [`SetsigSDK`](https://github.com/setsig/setsig-ios) | Swift Package Manager (iOS 15+) with Apple App Attest & SwiftUI Kiosk | [`setsig-ios`](https://github.com/setsig/setsig-ios) |
 | **Android / Kotlin** | [`setsig-android`](https://github.com/setsig/setsig-android) | Kotlin coroutines client, Google Play Integrity helper & Compose Kiosk | [`setsig-android`](https://github.com/setsig/setsig-android) |
 
