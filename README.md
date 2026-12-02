@@ -1,19 +1,19 @@
 <div align="center">
 
 # `setsig.com`
-### Physical Presence & Verification Infrastructure
+### Proof of Physical Presence and Delivery Infrastructure
 
 [![Verification Latency](https://img.shields.io/badge/Engine%20Target-p99%20%3C%2015ms-10B981?style=flat-square)](https://setsig.com)
-[![Hardware Attestation](https://img.shields.io/badge/Attestation-App%20Attest%20%2F%20Play%20Integrity-6366F1?style=flat-square)](https://setsig.com/technology)
-[![Visual Proof](https://img.shields.io/badge/Visual%20Proof-Cryptographic%20Evidence%20Chain-F59E0B?style=flat-square)](https://setsig.com/technology)
+[![Hardware Attestation](https://img.shields.io/badge/Attestation-App%20Attest%20%2F%20Play%20Integrity-6366F1?style=flat-square)](https://setsig.com/en/technology)
+[![Visual Proof](https://img.shields.io/badge/Visual%20Proof-Cryptographic%20Evidence%20Chain-F59E0B?style=flat-square)](https://setsig.com/en/technology)
 [![License](https://img.shields.io/badge/License-Apache%202.0%20SDKs-zinc?style=flat-square)](./LICENSE)
 
 <br />
 
-**Mathematical and Cryptographic Certainty for Physical Presence Verification.**  
-Eliminating location spoofing, proxy check-ins, remote screenshot attacks, and hardware emulation across mission-critical B2B workflows.
+**Prove real-world presence and delivery, with or without code.**  
+Eliminating fake delivery chargebacks, screenshot ticket sharing, location spoofing, and hardware emulation across e-commerce, venues, and enterprise workflows.
 
-[**Explore Platform**](https://setsig.com) • [**Developer Console**](https://console.setsig.com) • [**API Reference**](https://setsig.com/docs) • [**Integrations**](https://setsig.com/integrations)
+[**Explore Platform**](https://setsig.com) • [**Console ($5 Free Credit)**](https://console.setsig.com/register) • [**API Docs**](https://setsig.com/en/docs) • [**No-Code Integrations**](https://setsig.com/en/integrations) • [**AI Agents (`llms-full.txt`)**](https://setsig.com/llms-full.txt)
 
 </div>
 
@@ -21,51 +21,51 @@ Eliminating location spoofing, proxy check-ins, remote screenshot attacks, and h
 
 ## What is setsig?
 
-In an era of simulated software, mock locations, remote screen shares, and synthetic camera feeds, standard applications cannot trust client GPS or static QR codes.
+In an era of mock GPS apps, remote screen shares, and synthetic camera feeds, standard applications cannot trust client GPS or static QR codes.
 
 **setsig** answers a single question with non-repudiable cryptographic proof:
-> *"Was this specific user physically present at this exact venue at this exact second?"*
+> *"Was this specific device physically present at this exact location at this exact second?"*
 
-By unifying **Dynamic TOTP (RFC 6238)**, **Spherical Geofencing**, **Hardware-Backed Device Attestation**, and **Cryptographic Visual Evidence Chain**, setsig provides an enterprise-grade verification platform engineered for **sub-15 millisecond (p99)** response times.
+Connect **Shopify, WooCommerce, ikas, or Shopier** in 5 minutes without writing code, or embed **Dynamic TOTP (RFC 6238)**, **Spherical Geofencing**, **Hardware-Backed Device Attestation**, and **Cryptographic Visual Evidence Chain** into your own apps with **sub-15ms (p99)** latency.
 
 ---
 
 ## Multi-Layer Security Guarantees
 
-1. **Ephemeral Dynamic TOTP (30–60s):** Rotating QR payloads invalidate screenshots, forwarded photos, and remote relays within seconds.
-2. **Precision Geofencing:** Real-time distance verification against configurable physical venue boundaries.
+1. **Ephemeral Dynamic TOTP (30 to 60s):** Rotating QR payloads invalidate screenshots, forwarded photos, and remote relays within seconds.
+2. **Precision Geofencing:** Real-time Haversine distance verification against configurable physical venue perimeters.
 3. **Hardware-Backed Device Integrity:** Cryptographic device attestation supporting Apple App Attest and Google Play Integrity.
-4. **Cryptographic Visual Evidence Chain:** Two-stage live capture handshake (10s window) with SHA-256 digest binding and HMAC session sealing.
-5. **Distributed Single-Use Replay Protection:** Atomic single-use token locking combined with an immutable append-only verification ledger prevents double-spend and replay attacks.
+4. **Cryptographic Visual Evidence Chain:** Two-stage live capture handshake (10s window) with SHA-256 digest binding and HMAC-SHA256 session sealing.
+5. **Distributed Single-Use Replay Protection:** Atomic Redis token locking combined with PostgreSQL uniqueness constraints and an immutable double-entry ledger prevents double-spend and replay attacks.
 
 ---
 
-## Official SDK Ecosystem
+## No-Code E-Commerce & Venue Integrations
 
-All official client libraries are strictly versioned, type-safe, and ready for production:
+Launch physical delivery and check-in verification in minutes with zero custom backend code:
+
+| Platform | Integration | Setup | Repository |
+| :--- | :--- | :--- | :--- |
+| **Shopify** | Order Status & POS UI Extensions, GraphQL Sync & GDPR | ~2 min | [`setsig-shopify`](https://github.com/setsig/setsig-shopify) |
+| **WooCommerce** | WordPress HPOS Plugin, Admin Metabox & Kiosk Shortcodes | ~3 min | [`setsig-woocommerce`](https://github.com/setsig/setsig-woocommerce) |
+| **ikas** | OAuth App, Branch-to-Venue Sync & Embedded Kiosk | ~2 min | [`setsig-ikas`](https://github.com/setsig/setsig-ikas) |
+| **Shopier** | Multi-Tenant Webhook Bridge & Evidence Pack Generator | ~5 min | [`setsig-shopier`](https://github.com/setsig/setsig-shopier) |
+
+---
+
+## Official SDK Ecosystem (`v1.0.0`)
+
+All official client libraries are strictly typed, versioned, and ready for production:
 
 | Ecosystem | Package / Library | Description | Repository |
 | :--- | :--- | :--- | :--- |
-| **React / Next.js** | [`@setsig/react`](https://www.npmjs.com/package/@setsig/react) | React 18 & 19 hooks and RSC-safe components | [`setsig-skds-react`](https://github.com/setsig/setsig-skds-react) |
-| **iOS / Swift** | [`SetsigSDK`](https://github.com/setsig/setsig-skds-ios) | Swift Package Manager (iOS 15+) with Apple App Attest & SwiftUI Kiosk | [`setsig-skds-ios`](https://github.com/setsig/setsig-skds-ios) |
-| **Android / Kotlin** | [`setsig-android`](https://github.com/setsig/setsig-skds-android) | Kotlin coroutines client, Google Play Integrity helper & Compose Kiosk | [`setsig-skds-android`](https://github.com/setsig/setsig-skds-android) |
-| **Go** | [`setsig-go`](https://pkg.go.dev/github.com/setsig/setsig-go) | Idiomatic Go client with retries and constant-time HMAC verification | [`setsig-skds-go`](https://github.com/setsig/setsig-skds-go) |
-| **Node.js** | [`@setsig/node`](https://www.npmjs.com/package/@setsig/node) | Type-safe TypeScript / Node.js ESM client with webhook verification | [`setsig-skds-node`](https://github.com/setsig/setsig-skds-node) |
-| **Python** | [`setsig`](https://pypi.org/project/setsig/) | Python 3.10+ zero-dependency client with cryptographic helpers | [`setsig-skds-python`](https://github.com/setsig/setsig-skds-python) |
-| **Browser / Web** | [`@setsig/browser`](https://www.npmjs.com/package/@setsig/browser) | Web client with geolocation & Web Crypto SHA-256 | [`setsig-skds-browser`](https://github.com/setsig/setsig-skds-browser) |
-
----
-
-## E-Commerce & No-Code Integrations
-
-Launch physical check-in verification for workshops, events, and venues in minutes without custom backend code:
-
-| Platform | Integration | Setup | Access |
-| :--- | :--- | :--- | :--- |
-| **WooCommerce** | WordPress HPOS Plugin, Admin Metabox & Shortcodes | ~3 min | [`setsig-woocommerce`](https://github.com/setsig/setsig-woocommerce) |
-| **Shopify** | Order Status & POS UI Extensions, GraphQL Sync & GDPR | ~2 min | [`setsig-shopify`](https://github.com/setsig/setsig-shopify) |
-| **ikas** | OAuth App, Branch-to-Venue Sync & Embedded Kiosk | ~2 min | [`setsig-ikas`](https://github.com/setsig/setsig-ikas) |
-| **Shopier** | Managed Webhook Connector & Evidence Pack | ~5 min | [Console Integrations](https://console.setsig.com/integrations) |
+| **Node.js** | [`@setsig/node`](https://www.npmjs.com/package/@setsig/node) | Type-safe TypeScript / Node.js ESM client with webhook verification | [`setsig-node`](https://github.com/setsig/setsig-node) |
+| **React / Next.js** | [`@setsig/react`](https://www.npmjs.com/package/@setsig/react) | React 18 & 19 hooks and RSC-safe rotating QR kiosk components | [`setsig-react`](https://github.com/setsig/setsig-react) |
+| **Browser / Web** | [`@setsig/browser`](https://www.npmjs.com/package/@setsig/browser) | Web & tablet kiosk SDK with geolocation and Web Crypto SHA-256 | [`setsig-browser`](https://github.com/setsig/setsig-browser) |
+| **Go** | [`setsig-go`](https://pkg.go.dev/github.com/setsig/setsig-go) | Zero-dependency Go client with retries and constant-time HMAC verification | [`setsig-go`](https://github.com/setsig/setsig-go) |
+| **Python** | [`setsig`](https://pypi.org/project/setsig/) | Zero-dependency Python 3.10+ client with cryptographic helpers | [`setsig-python`](https://github.com/setsig/setsig-python) |
+| **iOS / Swift** | [`SetsigSDK`](https://github.com/setsig/setsig-ios) | Swift Package Manager (iOS 15+) with Apple App Attest & SwiftUI Kiosk | [`setsig-ios`](https://github.com/setsig/setsig-ios) |
+| **Android / Kotlin** | [`setsig-android`](https://github.com/setsig/setsig-android) | Kotlin coroutines client, Google Play Integrity helper & Compose Kiosk | [`setsig-android`](https://github.com/setsig/setsig-android) |
 
 ---
 
@@ -161,10 +161,11 @@ Please do not open public issues for sensitive security vulnerabilities.
 ## Governance & Enterprise Licensing
 
 - Core verification services and cryptographic visual evidence pipelines are operated by **setsig.com** under **AVCI Ventures**.
+- Available in 5 languages (`en`, `tr`, `de`, `ar`, `es`) with pay-as-you-go verification credits and zero monthly platform fees.
 - For enterprise deployments, custom SLAs, or volume licensing, contact [enterprise@setsig.com](mailto:enterprise@setsig.com).
 
 ---
 
 <div align="center">
-<sub>© 2026 setsig.com — AVCI Ventures. All rights reserved.</sub>
+<sub>© 2026 setsig.com - AVCI Ventures. All rights reserved.</sub>
 </div>
