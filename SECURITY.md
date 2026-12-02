@@ -1,4 +1,4 @@
-# Security Policy — setsig.com
+# Security Policy - setsig.com
 
 setsig.com takes the security and integrity of physical presence verification seriously. We appreciate responsible disclosure of any vulnerabilities found across our backend engines, APIs, mobile SDKs, or developer portals.
 
